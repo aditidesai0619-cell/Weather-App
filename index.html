@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather App</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+<div class="container">
+        <div class="card">
+          <h1>Weather App</h1>
+
+          <!--search-->
+          <div class="search-row">
+            <input type="text" id="cityInput" placeholder="Enter city name">
+            <button id="getWeatherBtn">🔍</button>
+          </div>
+
+          <!--city name-->
+          <h1 id="cityName" class="city"> New Delhi, IN </h1>
+
+          <!--weather icon-->
+          <div id="weatherIcon" style="font-size: 64px; text-align: center;">🌸</div>
+
+          <!--Temperature-->
+          <h1 id="temperature" class="temp"> 40°C </h1>
+
+          <!--weather description-->
+          <p id="weatherDescription" class="desc"> Sunny </p>
+
+          <!--divider to get a line-->
+          <div class="divider"></div>
+
+          <!--stats-->
+          <div class="stats">
+
+            <div class="stat">
+                <h3 id="humidity">68%</h3>
+                <p>Humidity</p>
+            </div>
+
+            <div class="stat">
+                <h3 id="wind">12 km/h</h3>
+                <p>Wind</p>
+            </div>
+
+            <div class="stat">
+                <h3 id="feelsLike">35°C</h3>
+                <p>Feels Like</p>
+            </div>
+          </div>
+       
+          <p class="bottom-tag">✦ have a lovely day ✦</p>
+    </div>
+
+</body>
+</html>
+
+
+
+  
+    
+    
+
+
+   
